@@ -1,6 +1,6 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# RTFCE -- Reconfigurable Temporal Fault/Constraint Engine
+# RTFCE - Reconfigurable Temporal Fault/Constraint Engine
 
 **Tiny Tapeout submission, SkyWater 130nm, TTSKY26c shuttle**
 
